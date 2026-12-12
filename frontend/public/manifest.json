@@ -1,0 +1,9 @@
+{
+  "name": "Audible",
+  "short_name": "Audible",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#6366f1",
+  "description": "Autonomous Knowledge-to-Media Intelligence Platform with Claim-to-Conversation Traceability"
+}

@@ -1,0 +1,7 @@
+Compact Fusion Power Plants vs Grid-Scale Solar + Battery Storage (2026 Research Brief)
+
+High-temperature superconducting (HTS) magnets allowed compact tokamak reactors in 2026 pilot facilities to double plasma magnetic confinement pressure while shrinking reactor volume by 75% compared to conventional copper-coil designs.
+When deuterium and tritium nuclei fuse inside the magnetic chamber, one gram of fuel releases roughly 90,000 kilowatt-hours of carbon-free baseload electricity—enough to power an average home for nearly 9 years without weather intermittency.
+Compact reactors also occupy less than 1% of the land footprint required by an equivalent utility-scale solar farm with multi-day lithium battery storage.
+Conversely, nuclear materials engineers warn that intense neutron bombardment degrades first-wall reactor tiles over 18 to 24 months, driving scheduled maintenance downtime and pushing early levelized electricity costs 2.4x higher than mature solar-plus-storage plants.
+Critics also note that global tritium fuel breeding remains experimental, meaning commercial deployment faces supply bottlenecks before 2035 unless automated blanket breeding reaches net-positive recovery rates above 105%.
